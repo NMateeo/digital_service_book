@@ -1,0 +1,23 @@
+.mainDescription {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.mainDescription h2 {
+    margin-top: 3rem;
+    margin-bottom: 1rem;
+}
+
+.mainDescription p {
+    margin: 2rem 0;
+    width: 50%;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+.line {
+    width: 20%;
+    border-bottom: 1px solid black;
+}

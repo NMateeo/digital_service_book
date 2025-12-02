@@ -1,0 +1,73 @@
+.loginPage {
+    display: flex;
+    margin-top: 6rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.loginPage h1 {
+    margin-bottom: 1.5rem;
+}
+
+.loginBlock {
+    display: flex;
+    margin-top: 2rem;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 20rem;
+    width: 22rem;
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    box-shadow: 0 0 18px rgba(1, 76, 216, 0.5);
+}
+
+.input {
+    display: flex;
+    margin: 1rem;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.value {
+    margin-top: 1rem;
+    background-color: rgba(255, 2555, 255, 0.5);
+    border: none;
+    border-radius: 18px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    width: 18rem;
+    padding: 12px 24px;
+}
+
+.submit {
+    justify-content: center;
+    display: flex;
+}
+
+.submit button {
+    background-color: white;
+    height: 2rem;
+    width: 7rem;
+    border-radius: 18px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    border: none;
+    transition: .3s;
+}
+
+.submit button:hover {
+    background-color:rgba(1, 76, 216, 0.5);
+    color: white;
+}
+
+.registration {
+    color: rgba(1, 76, 216, 0.5);
+    letter-spacing: 1px;
+    transition: color .3s;
+    margin-left: 1rem;
+}
+
+.registration:hover {
+    color: rgb(190, 0, 0);
+}
